@@ -34,7 +34,7 @@ A Telegram bot designed to collect customer booking requests.
 
 🔗 [View Project](https://github.com/dim-python-dev/telegram-booking-bot)
 
-## 📚 Currently Learning
+## 📚 Next features
 
 - SQLite
 - Database design
