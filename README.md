@@ -1,4 +1,4 @@
-# Hi, I'm Dmitry! 👋
+# Hi, I'm Dim! 👋
 
 ### Python Developer | Telegram Bots & Automation
 
